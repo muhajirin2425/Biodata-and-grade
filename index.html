@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Halaman Biodata</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <nav>
+            <a href="index.html" class="active">Biodata</a>
+            <a href="grade.html">Grade</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section id="profile-section" class="profile-card">
+            <img src="logopln.png" alt="Foto Profil" id="profile-photo">
+            <h1 id="display-nama">Muhajirin</h1>
+            <p id="display-nim">NIM: 202431128</p>
+            <p id="display-prodi">Program Studi: Teknik Informatika</p>
+            <p id="display-jenis-kelamin">Jenis Kelamin: Laki-laki</p>
+        </section>
+
+        <section id="form-section" class="form-card">
+            <h2>Lengkapi Identitas
+            </h2>
+            <form id="profile-form">
+                <label for="input-nama">Nama Lengkap:</label>
+                <input type="text" id="input-nama" required value="Muhajirin">
+
+                <label for="input-nim">NIM:</label>
+                <input type="text" id="input-nim" required value="202431128">
+
+                <label for="input-prodi">Program Studi:</label>
+                <input type="text" id="input-prodi" required value="Teknik Informatika">
+
+                <label for="input-jk">Jenis Kelamin:</label>
+                <select id="input-jk" required>
+                    <option value="Laki-laki">Laki-laki</option>
+                    <option value="Perempuan">Perempuan</option>
+                </select>
+
+                <button type="submit" id="btn-ubah">Ubah Profil</button>
+            </form>
+        </section>
+
+        <section id="topik-bebas" class="topic-card">
+            <h2>Informasi Singkat Tentang Saya</h2>
+            <div class="topic-grid">
+                <div>
+                    <h3>Hobi </h3>
+                    <p>Bermain game bersama teman dan bernang di akhir pekan.</p>
+                </div>
+                <div>
+                    <h3>Keahlian </h3>
+                    <p>Mampu membersihkan (cleaning), memproses, dan memvisualisasikan data sederhana menggunakan tool seperti Excel atau Python (Pandas).</p>
+                </div>
+                <div>
+                    <h3>Cita-cita </h3>
+                    <p>Menciptakan dan merilis video game sendiri dari awal hingga akhir, fokus pada storytelling dan mekanik yang unik.</p>
+                </div>
+            </div>
+              <a href="grade.html"><button type="submit" id="btn-grade">Halaman Grade</button></a>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>Muhajirin - 202431128 -Praktikum 2</p>
+    </footer>
+ 
+    <script>
+        function updateBiodata() {
+            const nama = document.getElementById('inputNama').value;
+            const nim = document.getElementById('inputNim').value;
+            const jk = document.getElementById('inputJk').value;
+            const prodi = document.getElementById('inputProdi').value;
+            
+            document.getElementById('nama').textContent = nama;
+            document.getElementById('nim').textContent = nim;
+            document.getElementById('jk').textContent = jk;
+            document.getElementById('prodi').textContent = prodi;
+            
+            alert('Biodata berhasil diubah!');
+        }
+    </script>
+</body>
+</html>
